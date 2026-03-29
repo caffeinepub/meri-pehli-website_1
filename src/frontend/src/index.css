@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Page backgrounds */
+    --background: 0.98 0.004 240;
+    --foreground: 0.18 0.012 240;
+
+    /* Cards */
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.012 240;
+
+    /* Popover */
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.012 240;
+
+    /* Primary = deep blue-gray (header/footer) */
+    --primary: 0.28 0.022 235;
+    --primary-foreground: 0.98 0 0;
+
+    /* Secondary */
+    --secondary: 0.94 0.006 240;
+    --secondary-foreground: 0.28 0.022 235;
+
+    /* Muted */
+    --muted: 0.94 0.006 240;
+    --muted-foreground: 0.52 0.012 240;
+
+    /* Accent = blue CTA #2F6FDC */
+    --accent: 0.52 0.18 255;
+    --accent-foreground: 1 0 0;
+
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Borders */
+    --border: 0.88 0.008 240;
+    --input: 0.88 0.008 240;
+    --ring: 0.52 0.18 255;
+
+    /* Nav/header bg: #24323A -> deep blue-gray */
+    --nav-bg: 0.28 0.022 220;
+
+    /* Hero bg: #F3F7FA */
+    --hero-bg: 0.965 0.008 230;
+
+    /* CTA button: #2F6FDC */
+    --cta: 0.5 0.19 257;
+    --cta-foreground: 1 0 0;
+
+    /* Charts */
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    /* Sidebar */
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.145 0 0;
+    --sidebar-primary: 0.205 0 0;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.97 0 0;
+    --sidebar-accent-foreground: 0.205 0 0;
+    --sidebar-border: 0.922 0 0;
+    --sidebar-ring: 0.708 0 0;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+}
